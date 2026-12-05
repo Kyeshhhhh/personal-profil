@@ -38,7 +38,7 @@ func newProfile() Profile {
 		Name:     "Kayyisa Dzorifah Zahra",
 		Role:     "Go Learner & Aspiring Backend Developer",
 		Initials: "RAP",
-		About:    "Halo! Saya sedang belajar Go dan membangun project backend menggunakan Go.",
+		About:    "Halo! Saya sedang belajar dan membuat project dengan go.",
 
 		Skills: []string{
 			"Go",
